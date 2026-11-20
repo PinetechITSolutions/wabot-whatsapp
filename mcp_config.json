@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "wabot": {
+      "url": "https://api.wabot.shop/mcp"
+    }
+  }
+}

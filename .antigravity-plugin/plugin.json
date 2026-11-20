@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "wabot-whatsapp",
+  "displayName": "WaBot WhatsApp",
+  "version": "1.0.0",
+  "description": "Send WhatsApp messages and approved templates, read and reply to customer chats, and manage contacts, campaigns and AI agents in your WaBot account.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Show my WhatsApp chats that are waiting for a reply",
+    "List my approved WhatsApp templates and send one to my newest contact",
+    "Create an AI agent that answers customer questions from my website"
+  ],
+  "author": { "name": "Pinetech IT Solutions", "email": "hello@wabot.shop", "url": "https://wabot.shop" },
+  "homepage": "https://docs.wabot.shop/developers/mcp/",
+  "repository": "https://github.com/PinetechITSolutions/wabot-whatsapp",
+  "license": "MIT",
+  "keywords": ["whatsapp", "whatsapp business", "messaging", "crm", "marketing", "customer support", "ai agents"]
+}

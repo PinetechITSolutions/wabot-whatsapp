@@ -1,0 +1,11 @@
+{
+  "name": "wabot-whatsapp",
+  "version": "1.0.0",
+  "description": "Send WhatsApp messages and approved templates, read and reply to customer chats, and manage contacts, campaigns and AI agents in your WaBot account.",
+  "mcpServers": {
+    "wabot": {
+      "httpUrl": "https://api.wabot.shop/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

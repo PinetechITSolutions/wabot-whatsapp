@@ -1,0 +1,78 @@
+# WaBot WhatsApp
+
+Send WhatsApp messages and approved templates, read and reply to customer chats, and manage contacts, campaigns and AI agents in your [WaBot](https://wabot.shop) account, from Antigravity or Gemini CLI.
+
+This repository is a plugin for **Google Antigravity** and an extension for **Gemini CLI**. Both connect to the WaBot MCP server at `https://api.wabot.shop/mcp` (remote, Streamable HTTP, nothing to install) and add skills that explain how WhatsApp messaging works: approved templates, the 24-hour customer-care window, template review by Meta, and reading conversations responsibly.
+
+WaBot is a WhatsApp Business Platform tool by Pinetech IT Solutions.
+
+## Before you start
+
+- A WaBot account. You can create one free at [app.wabot.shop](https://app.wabot.shop).
+- A WhatsApp number connected to that account (Settings, Meta Platforms, WhatsApp). You can keep using the WhatsApp Business app on the same number. See [Connect WhatsApp](https://docs.wabot.shop/getting-started/connect-whatsapp/).
+- WhatsApp message fees are charged by Meta, separately from WaBot.
+
+## Install
+
+**Antigravity**
+
+```
+agy plugin install https://github.com/PinetechITSolutions/wabot-whatsapp
+```
+
+Or add the server yourself in `mcp_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "wabot": { "serverUrl": "https://api.wabot.shop/mcp" }
+  }
+}
+```
+
+**Gemini CLI**
+
+```
+gemini extensions install https://github.com/PinetechITSolutions/wabot-whatsapp
+```
+
+## Sign in
+
+The first time a WaBot tool runs, a WaBot sign-in page opens on `api.wabot.shop`. Sign in with the email and password you use at `app.wabot.shop`, choose the workspace the agent may use if you have more than one, and allow access. The agent gets a token for that workspace only; your password is never shared with it. No API keys to copy.
+
+Developers who prefer keys can use the Client ID and Client Secret from WaBot under Settings, Developer, Client Settings, sent as `clientid` and `clientsecret` headers. See the [MCP documentation](https://docs.wabot.shop/developers/mcp/).
+
+## What the agent can do
+
+| Area | Examples |
+| --- | --- |
+| Account | Account and plan status, connected WhatsApp numbers, switch workspace (agencies) |
+| Templates | List, create and check the status of message templates |
+| Contacts | Find, create and tag contacts, import contacts |
+| Messaging | Send an approved template, or a free-form message inside the 24-hour window |
+| Conversations | Recent chats, message history, wait for or subscribe to replies |
+| Campaigns | Send a template to a group or tag and see the results |
+| AI agents | Set up an AI agent per number, teach it from your website or text, turn AI replies on or off |
+| Workflows | Automations such as follow-ups and replies |
+
+Tools that send messages or change data are marked as such, and the skills tell the agent to show you the recipient and the exact text before sending.
+
+## Example prompts
+
+- "Show my WhatsApp chats that are waiting for a reply."
+- "List my approved WhatsApp templates and send one to my newest contact."
+- "Create an AI agent that answers customer questions from my website."
+- "Send our offer template to everyone tagged VIP, and tell me how many were delivered."
+
+## Privacy and support
+
+- Privacy policy: https://wabot.shop/privacy-policy/
+- Terms: https://wabot.shop/terms/
+- Documentation: https://docs.wabot.shop/developers/mcp/
+- Support: hello@wabot.shop
+
+Message content is read live from your WaBot account when the agent asks for it.
+
+## License
+
+MIT
