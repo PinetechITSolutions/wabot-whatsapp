@@ -1,9 +1,9 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "wabot-whatsapp",
-  "displayName": "WaBot WhatsApp",
-  "version": "1.0.0",
-  "description": "Send WhatsApp messages and approved templates, read and reply to customer chats, and manage contacts, campaigns and AI agents in your WaBot account.",
+  "displayName": "Wabot WhatsApp",
+  "version": "1.0.1",
+  "description": "Send WhatsApp messages and approved templates, read and reply to customer chats, and manage contacts, campaigns and AI agents in your Wabot account.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Show my WhatsApp chats that are waiting for a reply",
