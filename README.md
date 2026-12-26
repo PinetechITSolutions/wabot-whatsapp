@@ -1,16 +1,16 @@
-# WaBot WhatsApp
+# Wabot WhatsApp
 
-Send WhatsApp messages and approved templates, read and reply to customer chats, and manage contacts, campaigns and AI agents in your [WaBot](https://wabot.shop) account, from Antigravity or Gemini CLI.
+Send WhatsApp messages and approved templates, read and reply to customer chats, and manage contacts, campaigns and AI agents in your [Wabot](https://wabot.shop) account, from Antigravity or Gemini CLI.
 
-This repository is a plugin for **Google Antigravity** and an extension for **Gemini CLI**. Both connect to the WaBot MCP server at `https://api.wabot.shop/mcp` (remote, Streamable HTTP, nothing to install) and add skills that explain how WhatsApp messaging works: approved templates, the 24-hour customer-care window, template review by Meta, and reading conversations responsibly.
+This repository is a plugin for **Google Antigravity** and an extension for **Gemini CLI**. Both connect to the Wabot MCP server at `https://api.wabot.shop/mcp` (remote, Streamable HTTP, nothing to install) and add skills that explain how WhatsApp messaging works: approved templates, the 24-hour customer-care window, template review by Meta, and reading conversations responsibly.
 
-WaBot is a WhatsApp Business Platform tool by Pinetech IT Solutions.
+Wabot is a WhatsApp Business Platform tool by Pinetech IT Solutions.
 
 ## Before you start
 
-- A WaBot account. You can create one free at [app.wabot.shop](https://app.wabot.shop).
+- A Wabot account. You can create one free at [app.wabot.shop](https://app.wabot.shop).
 - A WhatsApp number connected to that account (Settings, Meta Platforms, WhatsApp). You can keep using the WhatsApp Business app on the same number. See [Connect WhatsApp](https://docs.wabot.shop/getting-started/connect-whatsapp/).
-- WhatsApp message fees are charged by Meta, separately from WaBot.
+- WhatsApp message fees are charged by Meta, separately from Wabot.
 
 ## Install
 
@@ -38,9 +38,9 @@ gemini extensions install https://github.com/PinetechITSolutions/wabot-whatsapp
 
 ## Sign in
 
-The first time a WaBot tool runs, a WaBot sign-in page opens on `api.wabot.shop`. Sign in with the email and password you use at `app.wabot.shop`, choose the workspace the agent may use if you have more than one, and allow access. The agent gets a token for that workspace only; your password is never shared with it. No API keys to copy.
+The first time a Wabot tool runs, a Wabot sign-in page opens on `api.wabot.shop`. Sign in with the email and password you use at `app.wabot.shop`, choose the workspace the agent may use if you have more than one, and allow access. The agent gets a token for that workspace only; your password is never shared with it. No API keys to copy.
 
-Developers who prefer keys can use the Client ID and Client Secret from WaBot under Settings, Developer, Client Settings, sent as `clientid` and `clientsecret` headers. See the [MCP documentation](https://docs.wabot.shop/developers/mcp/).
+Developers who prefer keys can use the Client ID and Client Secret from Wabot under Settings, Developer, Client Settings, sent as `clientid` and `clientsecret` headers. See the [MCP documentation](https://docs.wabot.shop/developers/mcp/).
 
 ## What the agent can do
 
@@ -66,12 +66,12 @@ Tools that send messages or change data are marked as such, and the skills tell 
 
 ## Privacy and support
 
-- Privacy policy: https://wabot.shop/privacy-policy/
-- Terms: https://wabot.shop/terms/
+- Privacy policy: https://wabot.shop/privacy-policy-2/
+- Terms: https://wabot.shop/terms-conditions/
 - Documentation: https://docs.wabot.shop/developers/mcp/
 - Support: hello@wabot.shop
 
-Message content is read live from your WaBot account when the agent asks for it.
+Message content is read live from your Wabot account when the agent asks for it.
 
 ## License
 
